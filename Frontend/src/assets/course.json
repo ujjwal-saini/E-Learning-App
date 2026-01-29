@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "MERN Stack Development",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    "rating": "⭐ 4.8 (30k)",
+    "price": "₹1099",
+    "type": "Tutorial"
+  },
+  {
+    "id": 2,
+    "title": "Digital Marketing",
+    "image": "https://images.unsplash.com/photo-1557804506-669a67965ba0",
+    "rating": "⭐ 4.7 (30k)",
+    "price": "₹1999",
+    "type": "Tutorial"
+  },
+  {
+    "id": 3,
+    "title": "Python Programming",
+    "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4",
+    "rating": "⭐ 4.9 (32k)",
+    "price": "₹1099",
+    "type": "Tutorial"
+  }
+]
